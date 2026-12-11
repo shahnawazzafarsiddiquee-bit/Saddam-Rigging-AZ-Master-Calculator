@@ -63,11 +63,13 @@ First release: rigging, crane and sling calculators, Hardware Quick Selector, Sy
 
 **Category:** Tools  **Tags:** Engineering, Calculator
 **Contact details** (Store settings → Store listing contact details): Email `mh66152@gmail.com`, Phone `+91 78610 22592`
-**Privacy policy URL** (PR merge hone ke baad chalega):
+**Privacy policy URL** (live, 11 Dec 2026):
 
 ```
-https://github.com/shahnawazzafarsiddiquee-bit/Saddam-Rigging-AZ-Master-Calculator/blob/main/PRIVACY_POLICY.md
+https://brothercreation.netlify.app/privacy-rigging-calculator.html
 ```
+
+Backup: https://shahnawazzafarsiddiquee-bit.github.io/privacy-rigging.html
 
 ## App content (Policy → App content) ke jawab
 
